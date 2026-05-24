@@ -1,0 +1,21 @@
+{
+  "name": "jarvis-project",
+  "version": "2.0.0",
+  "description": "J.A.R.V.I.S — Personal AI Assistant powered by Gemini 2.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["jarvis", "ai", "gemini", "assistant"],
+  "author": "M Ikhsan Febrian",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@google/generative-ai": "^0.24.1",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-schedule": "^2.1.1",
+    "sqlite3": "^5.1.7"
+  }
+}

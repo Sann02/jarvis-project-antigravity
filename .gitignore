@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Environment — JANGAN pernah commit .env ke Git!
+.env
+
+# Database & logs
+jarvis.db
+log.txt
+
+# OS files
+.DS_Store
+Thumbs.db
